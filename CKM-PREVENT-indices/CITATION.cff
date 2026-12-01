@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "Code for: Do composite cardiometabolic indices add to PREVENT? Cardiovascular and all-cause mortality prediction in cardiovascular-kidney-metabolic syndrome stages 0-3 across US and Chinese cohorts"
+authors:
+  - alias: "Wangji635"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-29"
+repository-code: "https://github.com/Wangji635/CKM-PREVENT-indices"

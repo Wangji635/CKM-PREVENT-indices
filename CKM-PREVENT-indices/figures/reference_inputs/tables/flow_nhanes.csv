@@ -1,0 +1,9 @@
+step,n
+"Fasting subsample with TG & FPG measured, 2003-2018",26399
+TG and FPG non-missing,24345
+Age 45-79,9962
+Not pregnant,9962
+No self-reported clinical CVD (excludes CKM stage 4),8377
+Eligible for mortality linkage,8360
+Core anthropometric/lab variables non-missing,7801
+PREVENT computable; CKM stage 0-3 assigned,7801
