@@ -1,0 +1,22 @@
+# data and outputs never belong in the repository
+NHANES/
+CHARLS/
+*.xpt
+*.XPT
+*.dat
+*.dta
+*.rds
+*.RData
+*.zip
+fig_inputs/
+out/
+results/
+pipeline_logs/
+# R / Python / OS clutter
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
